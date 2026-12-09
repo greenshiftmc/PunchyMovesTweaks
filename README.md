@@ -1,3 +1,5 @@
+# Punchy Moves Tweaks
+
 A configurable client-side Fabric mod for **Minecraft 26.3** built primarily to let you use other player animation packs alongside **Punchy! Moves**' expression and camera systems.
 
 ## Features
@@ -28,3 +30,6 @@ Tested and verified alongside:
 
 ## AI Disclosure
 This mod was fully coded by Gemini and tested by humans.
+
+## License
+Licensed under the [MIT License](LICENSE).

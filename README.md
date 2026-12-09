@@ -1,20 +1,24 @@
-# Punchy Moves Tweaks
-
-A configurable client-side Fabric mod for **Minecraft 26.3** that lets you customize and selectively disable **Punchy! Moves** body/limb overrides, warnings, and camera behaviors so you can pair **Punchy! Camera** and **Punchy! Expressions** with player animation packs like **Fresh Player / Fresh Moves**.
+A configurable client-side Fabric mod for **Minecraft 26.3** built primarily to let you use other player animation packs alongside **Punchy! Moves**' expression and camera systems.
 
 ## Features
-- **Animation & Pose Toggles:** Disable Punchy! Moves' body, limb, swimming, elytra, emote, body-rotation blend, crouch render offset, or boat/ride overrides individually.
+- **Animation Pack Compatibility:** Selectively disables Punchy! Moves' body, limb, swimming, elytra, emote, and body-rotation overrides so third-party animation packs control player movement while keeping **Punchy! Camera** and **Punchy! Expressions** intact.
 - **Camera & HUD Tweaks:**
-  - **Zoomify FOV Compatibility:** Keeps Zoomify zoom working smoothly with Punchy! Camera.
+  - **Zoomify FOV Compatibility:** Keeps Zoomify zoom working smoothly while Punchy! Camera is active.
   - **First-Person Transition Hiding:** Honors Punchy! Camera's transition grace window so the camera does not clip inside the player head.
   - **Suppress Camera Toggle Actionbar:** Optionally hides the `"Punchy Camera: enabled/disabled"` overlay message.
 - **Warning Toggles:** Suppresses Punchy! Moves' *Missing Moves Pack* and *Conflicting Animations* popups.
-- **Not Enough Animations (NEA) Compatibility:** Automatically detects `notenoughanimations` (or lets you force NEA Safe Mode in config) to prevent rotation/pose conflicts on setups like Steam Deck.
+- **Not Enough Animations (NEA) Compatibility:** Automatically detects `notenoughanimations` (or lets you force NEA Safe Mode in config) to prevent rotation and pose conflicts.
+
+## Tested Compatibility
+Tested and verified alongside:
+- **FA+Player**
+- **Touch'n Motion**
+- **Zoomify**
+- **Not Enough Animations (NEA)**
 
 ## Configuration
 - **In-Game:** Open **Mod Menu → Punchy Moves Tweaks → Configure** (requires **YetAnotherConfigLib (YACL)**).
-- **Config File Location:** `config/punchymovestweaks.json`
-- **Separate Punchy! Moves Config:** Note that **Punchy! Moves** itself stores its own configuration files in a separate folder at `config/punchy/`.
+- **Config File:** `config/punchymovestweaks.json`
 
 ## Requirements
 - **Minecraft:** 26.3 (Fabric)
@@ -24,6 +28,3 @@ A configurable client-side Fabric mod for **Minecraft 26.3** that lets you custo
 
 ## AI Disclosure
 This mod was fully coded by Gemini and tested by humans.
-
-## License
-Licensed under the [MIT License](LICENSE).

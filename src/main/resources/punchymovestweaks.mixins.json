@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.greenshiftmc.punchymovestweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MissingMovesPackWarningMixin",
+    "ConflictingAnimationsWarningMixin",
+    "PlayerAnimationEngineMixin",
+    "AvatarRenderStateTrackerMixin",
+    "BoatRowingPoseMixin",
+    "PassengerRideDynamicsMixin",
+    "ElytraOuterRotationMixin",
+    "ZoomifyCameraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

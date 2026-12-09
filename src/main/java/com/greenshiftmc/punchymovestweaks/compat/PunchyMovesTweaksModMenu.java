@@ -1,0 +1,15 @@
+package com.greenshiftmc.punchymovestweaks.compat;
+
+import com.terraformersmc.modmenu.api.ConfigScreenFactory;
+import com.terraformersmc.modmenu.api.ModMenuApi;
+import net.fabricmc.loader.api.FabricLoader;
+
+public class PunchyMovesTweaksModMenu implements ModMenuApi {
+    @Override
+    public ConfigScreenFactory<?> getModConfigScreenFactory() {
+        if (FabricLoader.getInstance().isModLoaded("yet_another_config_lib_v3")) {
+            return PunchyMovesTweaksYaclScreen::create;
+        }
+        return parent -> null;
+    }
+}

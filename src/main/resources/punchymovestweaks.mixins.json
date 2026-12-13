@@ -11,6 +11,7 @@
     "BoatRowingPoseMixin",
     "PassengerRideDynamicsMixin",
     "ElytraOuterRotationMixin",
+    "ArmorRenderTypeMixin",
     "ZoomifyCameraMixin"
   ],
   "injectors": {

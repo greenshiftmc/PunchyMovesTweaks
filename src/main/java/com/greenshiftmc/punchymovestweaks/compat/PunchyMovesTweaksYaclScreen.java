@@ -23,11 +23,10 @@ public final class PunchyMovesTweaksYaclScreen {
                 .title(Component.literal("Punchy Moves Tweaks"))
                 .category(ConfigCategory.createBuilder()
                         .name(Component.literal("Tweaks & Compatibility"))
-                        .tooltip(Component.literal("Note: Punchy! Moves stores its own settings separately in config/punchy/"))
                         .group(OptionGroup.createBuilder()
                                 .name(Component.literal("General"))
                                 .description(OptionDescription.of(Component.literal(
-                                        "Config file: config/punchymovestweaks.json (Punchy! Moves' own config lives separately in config/punchy/).")))
+                                        "Config file: config/punchymovestweaks.json")))
                                 .option(Option.<Boolean>createBuilder()
                                         .name(Component.literal("Enable Punchy Moves Tweaks"))
                                         .description(OptionDescription.of(Component.literal(
@@ -41,7 +40,7 @@ public final class PunchyMovesTweaksYaclScreen {
                                 .option(Option.<Boolean>createBuilder()
                                         .name(Component.literal("Disable Body & Limb Animations"))
                                         .description(OptionDescription.of(Component.literal(
-                                                "Disables Punchy! Moves' body, limb, swimming, elytra, and emote overrides so player animation packs (such as Fresh Player) control movement while keeping Punchy! Camera and Expressions.")))
+                                                "Disables Punchy! Moves' body, limb, swimming, elytra, and emote overrides so player animation packs (such as FA+Player or Touch'n Motion) control movement while keeping Punchy! Camera and Expressions.")))
                                         .binding(defaults.disableBodyAnimations, () -> cfg.disableBodyAnimations, val -> cfg.disableBodyAnimations = val)
                                         .controller(TickBoxControllerBuilder::create)
                                         .build())
@@ -62,6 +61,13 @@ public final class PunchyMovesTweaksYaclScreen {
                                 .build())
                         .group(OptionGroup.createBuilder()
                                 .name(Component.literal("Camera & HUD Tweaks"))
+                                .option(Option.<Boolean>createBuilder()
+                                        .name(Component.literal("Fix Armor Shader Reflections"))
+                                        .description(OptionDescription.of(Component.literal(
+                                                "Keeps armor on its opaque render type while Punchy! Camera is active unless the player is actively fading near a wall, restoring LabPBR armor reflections in shaders like Complementary.")))
+                                        .binding(defaults.fixArmorReflections, () -> cfg.fixArmorReflections, val -> cfg.fixArmorReflections = val)
+                                        .controller(TickBoxControllerBuilder::create)
+                                        .build())
                                 .option(Option.<Boolean>createBuilder()
                                         .name(Component.literal("Zoomify FOV Compatibility"))
                                         .description(OptionDescription.of(Component.literal(

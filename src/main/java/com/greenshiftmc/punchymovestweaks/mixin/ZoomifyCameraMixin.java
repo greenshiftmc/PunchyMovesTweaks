@@ -1,5 +1,6 @@
 package com.greenshiftmc.punchymovestweaks.mixin;
 
+import com.greenshiftmc.punchymovestweaks.compat.ArmorReflectionBypass;
 import com.greenshiftmc.punchymovestweaks.config.PunchyMovesTweaksConfig;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
@@ -58,6 +59,13 @@ public abstract class ZoomifyCameraMixin {
         } catch (Throwable ignored) {
         }
         return 1.0F;
+    }
+
+    @Inject(method = "isActive()Z", at = @At("HEAD"), cancellable = true)
+    private static void pmt$keepArmorOpaqueWhenNotFading(CallbackInfoReturnable<Boolean> cir) {
+        if (ArmorReflectionBypass.consume()) {
+            cir.setReturnValue(false);
+        }
     }
 
     @Inject(method = "effectiveFov()F", at = @At("RETURN"), cancellable = true)

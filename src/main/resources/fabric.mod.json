@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "punchymovestweaks",
-  "version": "1.0.0+26.3",
+  "version": "1.0.1+26.3",
   "name": "Punchy Moves Tweaks",
-  "description": "Configurable compatibility and camera tweaks for Punchy! Moves—use Fresh Player/Moves animations alongside Punchy! Camera and Expressions, with Zoomify FOV support, warning toggles, and Not Enough Animations detection. Fully coded by Gemini and tested by humans.",
+  "description": "Configurable compatibility and camera tweaks for Punchy! Moves—use third-party animation packs alongside Punchy! Camera and Expressions, with Zoomify FOV support, Complementary armor reflection fix, warning toggles, and Not Enough Animations detection. Fully coded by Gemini and tested by humans.",
   "authors": [
     "greenshiftmc"
   ],

@@ -32,6 +32,7 @@ public class PunchyMovesTweaksConfig {
     public boolean enableZoomifyFov = true;
     public boolean honorFirstPersonTransitionHiding = true;
     public boolean suppressCameraToggleOverlay = true;
+    public boolean fixArmorReflections = true;
 
     // Warnings & Compatibility
     public boolean suppressMissingPackWarning = true;
@@ -69,6 +70,10 @@ public class PunchyMovesTweaksConfig {
 
     public boolean shouldSuppressCameraToggleOverlay() {
         return enabled && suppressCameraToggleOverlay;
+    }
+
+    public boolean shouldFixArmorReflections() {
+        return enabled && fixArmorReflections;
     }
 
     public boolean shouldSuppressMissingPackWarning() {

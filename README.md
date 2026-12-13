@@ -5,6 +5,7 @@ A configurable client-side Fabric mod for **Minecraft 26.3** built primarily to 
 ## Features
 - **Animation Pack Compatibility:** Selectively disables Punchy! Moves' body, limb, swimming, elytra, emote, and body-rotation overrides so third-party animation packs control player movement while keeping **Punchy! Camera** and **Punchy! Expressions** intact.
 - **Camera & HUD Tweaks:**
+  - **Fix Armor Shader Reflections:** Keeps armor on its opaque render type while Punchy! Camera is active unless the player is actively fading near a wall, restoring LabPBR armor reflections in shaders like Complementary.
   - **Zoomify FOV Compatibility:** Keeps Zoomify zoom working smoothly while Punchy! Camera is active.
   - **First-Person Transition Hiding:** Honors Punchy! Camera's transition grace window so the camera does not clip inside the player head.
   - **Suppress Camera Toggle Actionbar:** Optionally hides the `"Punchy Camera: enabled/disabled"` overlay message.
@@ -17,6 +18,7 @@ Tested and verified alongside:
 - **Touch'n Motion**
 - **Zoomify**
 - **Not Enough Animations (NEA)**
+- **Complementary Shaders** (LabPBR armor reflections)
 
 ## Configuration
 - **In-Game:** Open **Mod Menu → Punchy Moves Tweaks → Configure** (requires **YetAnotherConfigLib (YACL)**).
